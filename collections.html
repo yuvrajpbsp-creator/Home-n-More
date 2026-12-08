@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore curated gifting highlights across five budget ranges and eight categories from Home n More's 1,000+ product showroom in Kanpur.">
+    <title>Collections by Price Range | Home n More Kanpur</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+<script src="/_aistudio-iframe.js?v=659ba4cc"></script></head>
+<body>
+    <div class="top-notice">
+        <div class="container top-notice-inner">
+            <p>112/70, Sarojini Nagar, Kanpur &middot; Open Daily 11:00 AM &ndash; 10:00 PM</p>
+            <p><a href="tel:+919076747788">Call +91 9076747788</a> &middot; <a href="contact.html">Enquire Now &rarr;</a></p>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-link">
+                <img src="images-batch-1/logo.jpg" alt="Home n More logo" width="165" height="18" class="brand-logo">
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+            <nav id="nav-links" class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="collections.html" class="nav-link active">Collections</a>
+                <a href="corporate.html" class="nav-link">Corporate Inquiry</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-small nav-cta">Chat on WhatsApp</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow hero-anim hero-delay-1">Crockery, kitchenware, appliances, decor and gifts</p>
+                <h1 class="hero-anim hero-delay-2">Our Collections</h1>
+                <p class="lead-text hero-anim hero-delay-3">Explore curated highlights from our 1,000+ product showroom, grouped by store gifting budget (prices shown are MRP). Tap "Ask on WhatsApp" on any item to check full in-store availability.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container filter-panel">
+                <div class="card reveal">
+                    <div class="field">
+                        <label for="collection-search">Search curated highlights</label>
+                        <input type="text" id="collection-search" name="search" class="text-field" maxlength="40" placeholder="Search by product name or category..." value="">
+                    </div>
+                    <p class="field-label">Category</p>
+                    <div class="chip-row" id="category-chips">
+                        <button type="button" class="chip active" data-cat="all">All</button>
+                        <button type="button" class="chip" data-cat="appliances">Kitchen Appliances</button>
+                        <button type="button" class="chip" data-cat="casseroles">Casseroles &amp; Hot Pots</button>
+                        <button type="button" class="chip" data-cat="drinkware">Mugs, Tea &amp; Drink Sets</button>
+                        <button type="button" class="chip" data-cat="serveware">Bowls, Plates &amp; Serveware</button>
+                        <button type="button" class="chip" data-cat="bottles">Bottles, Flasks &amp; Jugs</button>
+                        <button type="button" class="chip" data-cat="dinner">Dinner, Soup &amp; Pudding Sets</button>
+                        <button type="button" class="chip" data-cat="cookware">Cookware</button>
+                        <button type="button" class="chip" data-cat="decor">Diyas &amp; Decor</button>
+                    </div>
+                    <div class="button-row">
+                        <button type="button" id="collection-clear" class="btn btn-outline btn-small">Clear Filters</button>
+                    </div>
+                </div>
+                <hr>
+                <p class="field-label">Jump to a range</p>
+                <div class="chip-row">
+                    <a href="#range-under-500" class="chip">Under &#8377;500</a>
+                    <a href="#range-500-1000" class="chip">&#8377;500 to &#8377;1,000</a>
+                    <a href="#range-1000-2000" class="chip">&#8377;1,000 to &#8377;2,000</a>
+                    <a href="#range-2000-3000" class="chip">&#8377;2,000 to &#8377;3,000</a>
+                    <a href="#range-3000-plus" class="chip">&#8377;3,000 and above</a>
+                </div>
+                <p class="count-text" id="collection-summary">Showing curated online highlights &mdash; 1,000+ products available in-store</p>
+            </div>
+        </section>
+
+        <div id="collections-area">
+            <section class="section section-alt" id="range-under-500">
+                <div class="container">
+                    <div class="range-head reveal">
+                        <div>
+                            <p class="eyebrow">Budget range</p>
+                            <h2>Under &#8377;500</h2>
+                        </div>
+                        <p class="count-text" id="count-under-500">Curated highlights</p>
+                    </div>
+                    <div class="product-grid" id="grid-under-500"></div>
+                    <div class="button-row center-row">
+                        <button type="button" class="btn btn-outline more-btn" id="more-under-500" data-band="under-500">Show more</button>
+                    </div>
+                </div>
+            </section>
+            <section class="section" id="range-500-1000">
+                <div class="container">
+                    <div class="range-head reveal">
+                        <div>
+                            <p class="eyebrow">Budget range</p>
+                            <h2>&#8377;500 to &#8377;1,000</h2>
+                        </div>
+                        <p class="count-text" id="count-500-1000">Curated highlights</p>
+                    </div>
+                    <div class="product-grid" id="grid-500-1000"></div>
+                    <div class="button-row center-row">
+                        <button type="button" class="btn btn-outline more-btn" id="more-500-1000" data-band="500-1000">Show more</button>
+                    </div>
+                </div>
+            </section>
+            <section class="section section-alt" id="range-1000-2000">
+                <div class="container">
+                    <div class="range-head reveal">
+                        <div>
+                            <p class="eyebrow">Budget range</p>
+                            <h2>&#8377;1,000 to &#8377;2,000</h2>
+                        </div>
+                        <p class="count-text" id="count-1000-2000">Curated highlights</p>
+                    </div>
+                    <div class="product-grid" id="grid-1000-2000"></div>
+                    <div class="button-row center-row">
+                        <button type="button" class="btn btn-outline more-btn" id="more-1000-2000" data-band="1000-2000">Show more</button>
+                    </div>
+                </div>
+            </section>
+            <section class="section" id="range-2000-3000">
+                <div class="container">
+                    <div class="range-head reveal">
+                        <div>
+                            <p class="eyebrow">Budget range</p>
+                            <h2>&#8377;2,000 to &#8377;3,000</h2>
+                        </div>
+                        <p class="count-text" id="count-2000-3000">Curated highlights</p>
+                    </div>
+                    <div class="product-grid" id="grid-2000-3000"></div>
+                    <div class="button-row center-row">
+                        <button type="button" class="btn btn-outline more-btn" id="more-2000-3000" data-band="2000-3000">Show more</button>
+                    </div>
+                </div>
+            </section>
+            <section class="section section-alt" id="range-3000-plus">
+                <div class="container">
+                    <div class="range-head reveal">
+                        <div>
+                            <p class="eyebrow">Budget range</p>
+                            <h2>&#8377;3,000 and above</h2>
+                        </div>
+                        <p class="count-text" id="count-3000-plus">Curated highlights</p>
+                    </div>
+                    <div class="product-grid" id="grid-3000-plus"></div>
+                    <div class="button-row center-row">
+                        <button type="button" class="btn btn-outline more-btn" id="more-3000-plus" data-band="3000-plus">Show more</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="section hidden" id="no-results">
+            <div class="container">
+                <h2>Didn&rsquo;t see that item online?</h2>
+                <p class="narrow-text">We stock over 1,000 products in our Kanpur showroom. Message us on WhatsApp and we will share more options right away.</p>
+                <a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Ask on WhatsApp</a>
+            </div>
+        </section>
+
+        <section class="banner-dark">
+            <div class="container banner-flex">
+                <div>
+                    <h2>Looking for More From Our 1,000+ Collection or Buying in Bulk?</h2>
+                    <p>Pick several highlights and quantities in one go, or tell us what you need on the Corporate Inquiry page.</p>
+                </div>
+                <div class="button-row">
+                    <a href="corporate.html#option-pick" class="btn btn-gold">Make a Bulk Enquiry</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-label="Product preview">
+            <div class="modal-box">
+                <button type="button" class="modal-close" id="modal-close" aria-label="Close product preview">Close &times;</button>
+                <div id="modal-content"></div>
+            </div>
+        </div>
+    </main>
+
+    <button type="button" id="back-top" class="back-top">&uarr; Back to top</button>
+    <a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer" id="whatsapp-button" class="sticky-cta">WhatsApp Us</a>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Home n More&trade;</h3>
+                <p>Crockery | Appliances | Steelware | Kitchenware | HoReCa | Plastics | Decor | Gifts</p>
+                <p class="footer-note">Note: This is a student project for IIMB&#39;s(Web Development Project). This is not an official site for Home n More.</p>
+            </div>
+            <div>
+                <h3>Pages</h3>
+                <ul class="plain-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="corporate.html">Corporate Inquiry</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Visit Us</h3>
+                <p>112/70, Sarojini Nagar, Mariampur Road, Kanpur - 208005</p>
+                <p>Open daily, 11:00 AM - 10:00 PM</p>
+                <p><a href="tel:+919076747788">+91 9076747788</a></p>
+                <p><a href="mailto:homenmore.in@gmail.com">homenmore.in@gmail.com</a></p>
+            </div>
+            <div>
+                <h3>Connect</h3>
+                <ul class="plain-list">
+                    <li><a href="https://www.instagram.com/homenmore.in/" target="_blank" rel="noopener noreferrer">Instagram (@homenmore.in)</a></li>
+                    <li><a href="https://chat.whatsapp.com/DkzvFH7NuqAEUCpSmsicxP" target="_blank" rel="noopener noreferrer">WhatsApp Community</a></li>
+                    <li><a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a></li>
+                    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Home+n+More+112%2F70+Sarojini+Nagar+Mariampur+Road+Kanpur+208005" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request a corporate, Diwali, wedding or HoReCa bulk order quote from Home n More's 1,000+ product showroom in Kanpur.">
+    <title>Corporate &amp; Bulk Inquiry | Home n More Kanpur</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+<script src="/_aistudio-iframe.js?v=659ba4cc"></script></head>
+<body>
+    <div class="top-notice">
+        <div class="container top-notice-inner">
+            <p>112/70, Sarojini Nagar, Kanpur &middot; Open Daily 11:00 AM &ndash; 10:00 PM</p>
+            <p><a href="tel:+919076747788">Call +91 9076747788</a> &middot; <a href="contact.html">Enquire Now &rarr;</a></p>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-link">
+                <img src="images-batch-1/logo.jpg" alt="Home n More logo" width="165" height="18" class="brand-logo">
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+            <nav id="nav-links" class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="corporate.html" class="nav-link active">Corporate Inquiry</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-small nav-cta">Chat on WhatsApp</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow hero-anim hero-delay-1">Diwali, corporate, wedding and HoReCa orders</p>
+                <h1 class="hero-anim hero-delay-2">Corporate Inquiry</h1>
+                <p class="lead-text hero-anim hero-delay-3">Choose how you would like to tell us what you need from our 1,000+ product showroom. Send it on WhatsApp or by email.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="choice-grid" id="choice-tabs">
+                    <button type="button" class="choice-btn active" data-target="option-write">
+                        <span class="choice-title">1. Tell us what you need</span>
+                        <span class="choice-text">Type the products, quantity and budget in your own words.</span>
+                    </button>
+                    <button type="button" class="choice-btn" data-target="option-pick">
+                        <span class="choice-title">2. Pick from our highlights</span>
+                        <span class="choice-text">Choose products and quantities from our featured catalogue.</span>
+                    </button>
+                </div>
+
+                <div class="option-panel card reveal" id="option-write">
+                    <h2>Tell Us What You Need</h2>
+                    <form id="form-write" action="mailto:homenmore.in@gmail.com?subject=Website%20Corporate%20Enquiry" method="post" enctype="text/plain">
+                        <div class="field-grid">
+                            <div class="field">
+                                <label for="a-name">Your name *</label>
+                                <input type="text" id="a-name" name="name" class="text-field" required minlength="2" maxlength="60" placeholder="Your full name">
+                            </div>
+                            <div class="field">
+                                <label for="a-phone">Phone / WhatsApp number *</label>
+                                <input type="tel" id="a-phone" name="phone" class="text-field" required minlength="10" maxlength="15" pattern="[0-9+\-\s]{10,15}" placeholder="10-digit mobile number">
+                            </div>
+                            <div class="field">
+                                <label for="a-email">Email address *</label>
+                                <input type="email" id="a-email" name="email" class="text-field" required placeholder="you@example.com">
+                            </div>
+                            <div class="field">
+                                <label for="a-company">Company or organisation (optional)</label>
+                                <input type="text" id="a-company" name="company" class="text-field" maxlength="60" placeholder="Company or organisation name">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <p class="field-label">Occasion *</p>
+                            <div class="choice-row">
+                                <label class="radio-label"><input type="radio" name="occasion" value="Diwali / Festive gifting" checked> Diwali / Festive gifting</label>
+                                <label class="radio-label"><input type="radio" name="occasion" value="Corporate gifting"> Corporate gifting</label>
+                                <label class="radio-label"><input type="radio" name="occasion" value="Wedding trousseau"> Wedding trousseau</label>
+                                <label class="radio-label"><input type="radio" name="occasion" value="HoReCa / business supply"> HoReCa / business supply</label>
+                            </div>
+                        </div>
+                        <div class="field-grid">
+                            <div class="field">
+                                <label for="a-quantity">How many pieces or sets?</label>
+                                <input type="number" id="a-quantity" name="quantity" class="text-field" min="1" value="25">
+                            </div>
+                            <div class="field">
+                                <label for="a-budget">Budget per gift in &#8377;</label>
+                                <input type="number" id="a-budget" name="budget" class="text-field" min="1" value="750">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="a-need">What kind of products do you want? *</label>
+                            <input type="text" id="a-need" name="need" class="text-field" required minlength="5" maxlength="200" placeholder="e.g. Casserole gift sets, mugs or dinner sets">
+                        </div>
+                        <div class="preview-box">
+                            <p class="preview-title">Your message (updates as you type)</p>
+                            <div id="preview-write"></div>
+                        </div>
+                        <div class="button-row">
+                            <a href="https://wa.me/919076747788" id="wa-write" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Send on WhatsApp</a>
+                            <button type="submit" class="btn btn-outline">Send by Email</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="option-panel reveal hidden" id="option-pick">
+                    <div class="pick-grid">
+                        <div class="card reveal">
+                            <h2>Choose Products</h2>
+                            <div class="field">
+                                <label for="picker-search">Search curated highlights</label>
+                                <input type="text" id="picker-search" name="picker" class="text-field" maxlength="40" placeholder="Search by product name or category..." value="">
+                            </div>
+                            <div class="chip-row" id="picker-chips">
+                                <button type="button" class="chip active" data-band="all">All ranges</button>
+                                <button type="button" class="chip" data-band="under-500">Under &#8377;500</button>
+                                <button type="button" class="chip" data-band="500-1000">&#8377;500 to &#8377;1,000</button>
+                                <button type="button" class="chip" data-band="1000-2000">&#8377;1,000 to &#8377;2,000</button>
+                                <button type="button" class="chip" data-band="2000-3000">&#8377;2,000 to &#8377;3,000</button>
+                                <button type="button" class="chip" data-band="3000-plus">&#8377;3,000 and above</button>
+                            </div>
+                            <p class="count-text" id="picker-count"></p>
+                            <div id="picker-list"></div>
+                            <div class="button-row center-row">
+                                <button type="button" id="picker-more" class="btn btn-outline btn-small">Show more products</button>
+                            </div>
+                        </div>
+                        <div class="card reveal">
+                            <h2>Your Selection</h2>
+                            <form id="form-pick" action="mailto:homenmore.in@gmail.com?subject=Website%20Catalogue%20Enquiry" method="post" enctype="text/plain">
+                                <div id="picked-list"></div>
+                                <p class="total-text" id="picked-total"></p>
+                                <div class="field">
+                                    <label for="b-name">Your name *</label>
+                                    <input type="text" id="b-name" name="name" class="text-field" required minlength="2" maxlength="60" placeholder="Your full name">
+                                </div>
+                                <div class="field">
+                                    <label for="b-phone">Phone / WhatsApp number *</label>
+                                    <input type="tel" id="b-phone" name="phone" class="text-field" required minlength="10" maxlength="15" pattern="[0-9+\-\s]{10,15}" placeholder="10-digit mobile number">
+                                </div>
+                                <div class="field">
+                                    <label for="b-email">Email address *</label>
+                                    <input type="email" id="b-email" name="email" class="text-field" required placeholder="you@example.com">
+                                </div>
+                                <div class="field">
+                                    <label for="b-company">Company (optional)</label>
+                                    <input type="text" id="b-company" name="company" class="text-field" maxlength="60" placeholder="Company or organisation name">
+                                </div>
+                                <div class="field">
+                                    <label for="b-note">Anything else? (optional)</label>
+                                    <input type="text" id="b-note" name="note" class="text-field" maxlength="200" placeholder="Delivery timeline, branding or gift wrapping notes">
+                                </div>
+                                <div class="field">
+                                    <label for="b-summary">Selected products (filled in automatically)</label>
+                                    <input type="text" id="b-summary" name="selectedProducts" class="text-field" readonly value="">
+                                </div>
+                                <div class="preview-box">
+                                    <p class="preview-title">Your message (updates as you type)</p>
+                                    <div id="preview-pick"></div>
+                                </div>
+                                <div class="button-row">
+                                    <a href="https://wa.me/919076747788" id="wa-pick" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Send on WhatsApp</a>
+                                    <button type="submit" class="btn btn-outline">Send by Email</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Package guide</p>
+                    <h2>Gifting &amp; Bulk Supply Tiers</h2>
+                    <p class="narrow-text">Indicative budgets based on our catalogue MRP. Final bulk rates and custom hampers are confirmed on request.</p>
+                </div>
+                <div class="card reveal table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Package Tier</th>
+                                <th>Ideal Occasion</th>
+                                <th>Suggested Items</th>
+                                <th>Budget per Gift (MRP)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Boutique Festive Gift</td>
+                                <td>Diwali, housewarming, return gifts</td>
+                                <td>Bowl sets, mug sets, steel bottles</td>
+                                <td>&#8377;265 &ndash; &#8377;1,000</td>
+                            </tr>
+                            <tr>
+                                <td>Corporate Executive Set</td>
+                                <td>Client &amp; employee appreciation</td>
+                                <td>Casserole sets, bottle gift sets, tea sets</td>
+                                <td>&#8377;1,000 &ndash; &#8377;3,000</td>
+                            </tr>
+                            <tr>
+                                <td>Premium &amp; Wedding Trousseau</td>
+                                <td>Bridal &amp; family gifting</td>
+                                <td>Dinner sets, decanter sets, appliances</td>
+                                <td>&#8377;3,000 &ndash; &#8377;10,000+</td>
+                            </tr>
+                            <tr>
+                                <td>HoReCa Commercial Supply</td>
+                                <td>Hotels, cafes &amp; caterers</td>
+                                <td>Serving platters, bowls, steelware</td>
+                                <td>Quote on request</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">Custom gift wrapping and seasonal combinations from 1,000+ showroom products can be discussed at our Sarojini Nagar store.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Good to know</p>
+                    <h2>Bulk Order Questions</h2>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">What happens after I send my enquiry?</button>
+                        <p class="faq-answer">The store reads your message and replies with availability and bulk rates on WhatsApp, phone or email.</p>
+                    </div>
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">Are the prices final?</button>
+                        <p class="faq-answer">Prices on this website are MRP from the store catalogue. Bulk rates are confirmed by the store when it replies.</p>
+                    </div>
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">Can I see the products before ordering?</button>
+                        <p class="faq-answer">Yes. Visit the showroom at 112/70, Sarojini Nagar, Mariampur Road, Kanpur, open daily 11:00 AM to 10:00 PM.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button type="button" id="back-top" class="back-top">&uarr; Back to top</button>
+    <a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer" id="whatsapp-button" class="sticky-cta">WhatsApp Us</a>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Home n More&trade;</h3>
+                <p>Crockery | Appliances | Steelware | Kitchenware | HoReCa | Plastics | Decor | Gifts</p>
+                <p class="footer-note">Note: This is a student project for IIMB&#39;s(Web Development Project). This is not an official site for Home n More.</p>
+            </div>
+            <div>
+                <h3>Pages</h3>
+                <ul class="plain-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="corporate.html">Corporate Inquiry</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Visit Us</h3>
+                <p>112/70, Sarojini Nagar, Mariampur Road, Kanpur - 208005</p>
+                <p>Open daily, 11:00 AM - 10:00 PM</p>
+                <p><a href="tel:+919076747788">+91 9076747788</a></p>
+                <p><a href="mailto:homenmore.in@gmail.com">homenmore.in@gmail.com</a></p>
+            </div>
+            <div>
+                <h3>Connect</h3>
+                <ul class="plain-list">
+                    <li><a href="https://www.instagram.com/homenmore.in/" target="_blank" rel="noopener noreferrer">Instagram (@homenmore.in)</a></li>
+                    <li><a href="https://chat.whatsapp.com/DkzvFH7NuqAEUCpSmsicxP" target="_blank" rel="noopener noreferrer">WhatsApp Community</a></li>
+                    <li><a href="https://wa.me/919076747788" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a></li>
+                    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Home+n+More+112%2F70+Sarojini+Nagar+Mariampur+Road+Kanpur+208005" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
